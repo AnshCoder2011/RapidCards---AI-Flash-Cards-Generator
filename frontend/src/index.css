@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    @apply bg-white text-black dark:bg-[#111111] dark:text-white transition-all duration-300;
+}
+
+
+html {
+    transition: background 0.3s, color 0.3s;
+}
